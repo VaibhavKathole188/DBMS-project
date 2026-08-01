@@ -13,7 +13,7 @@ if (!isset($_SESSION['admin'])) {
 <html>
 
 <head>
-    <title>Add Book</title>
+    <title>Add a Book</title>
     <link rel="stylesheet" href="../css/styles.css">
 </head>
 
